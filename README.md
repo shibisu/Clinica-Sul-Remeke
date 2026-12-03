@@ -1,16 +1,21 @@
-# React + Vite
+# Clínica Sul
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema web de gestão clínica desenvolvido em **React** com **Vite**, focado no controlo de pacientes, médicos, agendamentos de consultas e indicadores iniciais.
 
-Currently, two official plugins are available:
+## Funcionalidades
+- **Autenticação:** ecrã de login com proteção de rotas privadas.
+- **Início:** indicadores gerais (consultas, pacientes, médicos e pendentes) e tabela de próximas consultas.
+- **Pacientes:** registo, listagem, edição e remoção de pacientes.
+- **Médicos:** gestão de médicos (nome, especialidade, CRM, CEP/cidade) com filtro e busca.
+- **Agendamentos:** marcação, edição e remoção de consultas, filtro por médico e aviso não bloqueante de feriados via BrasilAPI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
+- React e Vite
+- CSS (`src/App.css`)
+- Integração com API externa (BrasilAPI)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como executar o projeto
+```bash
+npm install
+npm run dev
+'''
