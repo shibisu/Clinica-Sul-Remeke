@@ -13,11 +13,12 @@ export function App() {
     <ClinicProvider>
       <BrowserRouter>
         <Routes>
-        <Route path="/login" element={<Login />} />
-        <Route path="/" element={<PrivateRoute><Inicio /></PrivateRoute>} />
-        <Route path="/pacientes" element={<PrivateRoute><Pacientes /></PrivateRoute>} />
-        <Route path="/medicos" element={<PrivateRoute><Medicos /></PrivateRoute>} />
-        <Route path="/agendamentos" element={<PrivateRoute><Agendamentos /></PrivateRoute>} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/" element={<PrivateRoute><Inicio /></PrivateRoute>} />
+          <Route path="/pacientes" element={<PrivateRoute><Pacientes /></PrivateRoute>} />
+          <Route path="/medicos" element={<PrivateRoute><Medicos /></PrivateRoute>} />
+          <Route path="/agendamentos" element={<PrivateRoute><Agendamentos /></PrivateRoute>} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </BrowserRouter>
     </ClinicProvider>
